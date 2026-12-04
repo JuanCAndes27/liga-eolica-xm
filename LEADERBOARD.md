@@ -1,16 +1,16 @@
 # 🌬️ Liga de Pronóstico Eólico Colombia — Leaderboard
 
-_Actualizado: 2026-12-03 09:20 (hora Colombia) · Parque: **Guajira I** (20 MW) · Gana quien **pierde menos dinero por desviaciones**: faltar cuesta 50% del precio de bolsa, sobrar cuesta 20% · TRM 3,800 · Cuantil óptimo teórico ≈ 0.29_
+_Actualizado: 2026-12-04 15:13 (hora Colombia) · Parque: **Guajira I** (20 MW) · Gana quien **pierde menos dinero por desviaciones**: faltar cuesta 50% del precio de bolsa, sobrar cuesta 20% · TRM 3,800 · Cuantil óptimo teórico ≈ 0.29_
 
 ## 🏆 Liga oficial (compromisos hechos ANTES de conocer el dato real)
 
 | # | Modelo | Autor | Días | 💵 Costo de desvío (USD/día) | % del valor de la energía | Skill $ vs persistencia | MAE (MWh) | Sesgo (MWh) |
 |---|---|---|---|---|---|---|---|---|
-| 🥇 | GBM cuantil óptimo | profe | 32 | 3,583 | 6.4% | +33.6% | 3.36 | -0.88 |
-| 🥈 | GBM viento | profe | 32 | 3,795 | 6.8% | +29.7% | 3.18 | +0.17 |
-| 🥉 | Curva de potencia empírica | profe | 32 | 4,003 | 7.2% | +25.8% | 3.37 | +0.42 |
-| 4 | Perfil horario 14 días | profe | 32 | 4,700 | 8.4% | +12.9% | 4.34 | -1.49 |
-| 5 | Persistencia | profe | 32 | 5,397 | 9.7% | — | 5.24 | -2.24 |
+| 🥇 | GBM cuantil óptimo | profe | 33 | 3,577 | 6.2% | +33.2% | 3.34 | -0.91 |
+| 🥈 | GBM viento | profe | 33 | 3,776 | 6.6% | +29.5% | 3.15 | +0.12 |
+| 🥉 | Curva de potencia empírica | profe | 33 | 3,930 | 6.9% | +26.7% | 3.29 | +0.40 |
+| 4 | Perfil horario 14 días | profe | 33 | 4,691 | 8.2% | +12.5% | 4.32 | -1.56 |
+| 5 | Persistencia | profe | 33 | 5,359 | 9.3% | — | 5.12 | -2.13 |
 
 ![último día](resultados/ultimo_dia.png)
 
